@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Controle ADB Robson"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Peça o endereço e o código ao administrador."
+        android:textSize="13sp"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/inputServidor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Endereço do servidor (ex: 100.65.10.20:5590)"
+        android:inputType="textUri" />
+
+    <EditText
+        android:id="@+id/inputToken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Código de acesso"
+        android:inputType="textVisiblePassword" />
+
+    <Button
+        android:id="@+id/botaoConectar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Conectar" />
+
+    <Button
+        android:id="@+id/botaoBateria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Permitir rodar sempre em segundo plano" />
+
+    <TextView
+        android:id="@+id/textoStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textSize="13sp" />
+
+</LinearLayout>

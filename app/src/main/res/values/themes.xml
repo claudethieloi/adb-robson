@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.AgenteRobson" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#5dcaa5</item>
+        <item name="colorPrimaryDark">#1b2a24</item>
+        <item name="colorAccent">#5dcaa5</item>
+        <item name="android:windowBackground">#15201c</item>
+    </style>
+</resources>
